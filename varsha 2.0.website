@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For My Love ❤️ Varsha</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Gift Screen -->
+
+<section id="giftScreen">
+
+<div class="gift-box" onclick="openGift()">
+
+<img src="images/gift.png" alt="Gift">
+
+<p>Tap To Open Your Surprise ❤️</p>
+
+</div>
+
+</section>
+
+<!-- Intro -->
+
+<section id="intro">
+
+<h1>Welcome My Love ❤️</h1>
+
+<h2>Varsha</h2>
+
+<p id="typing"></p>
+
+<button onclick="enterWebsite()">
+
+Continue 💖
+
+</button>
+
+</section>
+
+<!-- Main Website -->
+
+<section id="main">
+
+<h1 class="mainTitle">
+
+Our Beautiful Love Story ❤️
+
+</h1>
+
+<div class="loveTimer">
+
+<h2>Together Since</h2>
+
+<p>13 March 2026 💖</p>
+
+<h3 id="timer"></h3>
+
+</div>
+
+<div class="slider">
+
+<img src="images/photo1.jpg" class="slide active">
+
+<img src="images/photo2.jpg" class="slide">
+
+<img src="images/photo3.jpg" class="slide">
+
+<img src="images/photo4.jpg" class="slide">
+
+</div><!-- Love Letter -->
+
+<section class="loveLetter">
+
+<h2>💌 A Letter For You</h2>
+
+<p id="letter">
+Dear Varsha ❤️,
+
+The day you came into my life,
+everything became more beautiful.
+
+Every smile of yours is my happiness.
+Every moment with you is my favorite memory.
+
+No matter what happens,
+I promise to stand beside you,
+respect you, support you,
+and love you forever.
+
+You are my today,
+my tomorrow,
+and my forever.
+
+❤️ I Love You So Much ❤️
+
+– Yours Forever
+</p>
+
+</section>
+
+<!-- Video -->
+
+<section class="videoSection">
+
+<h2>🎥 Our Special Memory</h2>
+
+<video controls>
+<source src="video/love.mp4" type="video/mp4">
+</video>
+
+</section>
+
+<!-- Music -->
+
+<section class="musicSection">
+
+<h2>🎵 Our Song</h2>
+
+<audio controls loop>
+<source src="music/song.mp3" type="audio/mp3">
+</audio>
+
+</section>
+
+<!-- Final Screen -->
+
+<section class="finalMessage">
+
+<h1>❤️ I Love You Forever ❤️</h1>
+
+<h2>Varsha 💖</h2>
+
+<p>
+Thank you for being the best part of my life.
+Forever Yours...
+</p>
+
+</section>
+
+<footer>
+
+<p>Made with ❤️ only for Varsha</p>
+
+</footer>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff9ecf,#ffd6e8,#fff0f6);
+color:#fff;
+overflow-x:hidden;
+}
+
+#loader{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:#ff4f8b;
+display:flex;
+justify-content:center;
+align-items:center;
+z-index:9999;
+font-size:28px;
+animation:fadeOut 3s forwards;
+}
+
+@keyframes fadeOut{
+0%{opacity:1;}
+90%{opacity:1;}
+100%{
+opacity:0;
+visibility:hidden;
+}
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:url("images/bg.jpg") center/cover;
+position:relative;
+}
+
+.overlay{
+background:rgba(255,105,180,.35);
+padding:40px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+.love-title{
+font-family:'Great Vibes',cursive;
+font-size:70px;
+margin-bottom:15px;
+}
+
+.subtitle{
+font-size:20px;
+margin-bottom:30px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:50px;
+background:#fff;
+color:#ff2e7a;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+#mainContent{
+padding:40px 20px;
+text-align:center;
+display:none;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+margin-top:25px;
+}
+
+.gallery img{
+width:100%;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,.25);
+transition:.4s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}#loveDate{
+font-size:28px;
+margin:20px 0;
+font-weight:bold;
+color:#fff;
+}
+
+#timer{
+font-size:24px;
+margin-bottom:40px;
+color:#fff8fc;
+}
+
+.letter{
+max-width:800px;
+margin:40px auto;
+padding:30px;
+background:rgba(255,255,255,.15);
+border-radius:20px;
+backdrop-filter:blur(12px);
+line-height:1.8;
+}
+
+.letter h2,
+.video-section h2,
+.music h2{
+margin-bottom:20px;
+font-size:32px;
+}
+
+.video-section,
+.music{
+margin:50px auto;
+max-width:900px;
+}
+
+video,
+audio{
+width:100%;
+border-radius:15px;
+}
+
+footer{
+margin-top:50px;
+padding:20px;
+text-align:center;
+font-size:18px;
+background:rgba(0,0,0,.2);
+}
+
+@media (max-width:768px){
+
+.love-title{
+font-size:48px;
+}
+
+.subtitle{
+font-size:16px;
+}
+
+button{
+font-size:16px;
+padding:12px 25px;
+}
+
+.gallery{
+grid-template-columns:1fr 1fr;
+}
+
+#timer{
+font-size:18px;
+}
+
+}
+
+@keyframes floatHearts{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-100vh);
+opacity:0;
+}
+}
+
+.heart{
+position:fixed;
+bottom:-20px;
+font-size:20px;
+animation:floatHearts 8s linear infinite;
+pointer-events:none;
+}function startLove() {
+    document.querySelector(".hero").style.display = "none";
+    document.getElementById("mainContent").style.display = "block";
+}
+
+const startDate = new Date("March 13, 2026 00:00:00");
+
+function updateTimer() {
+    const now = new Date();
+    const diff = now - startDate;
+
+    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+    const minutes = Math.floor((diff / (1000 * 60)) % 60);
+    const seconds = Math.floor((diff / 1000) % 60);
+
+    document.getElementById("timer").innerHTML =
+        `${days} Days 💖 ${hours} Hours 💕 ${minutes} Minutes 💗 ${seconds} Seconds`;
+}
+
+setInterval(updateTimer, 1000);
+updateTimer();
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.className = "heart";
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (20 + Math.random() * 20) + "px";
+    heart.style.animationDuration = (4 + Math.random() * 4) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 8000);
+}
+
+setInterval(createHeart, 300);const startDate = new Date("March 13, 2026 00:00:00");
